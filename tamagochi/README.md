@@ -1,16 +1,18 @@
-# Mačací dom
+# Tamagochi
 
-Jednoduchá 2D hra o starostlivosti o virtuálnu mačku. Projekt je vytvorený v Godot Engine 4.7.
+Jednoduchá 2D hra o starostlivosti o virtuálnu mačku, vytvorená v Godot Engine 4.7.
 
-## Stiahnutie hry
+## Hranie bez inštalácie Godot Engine
 
-[Stiahnuť ZIP archív hry](./tamagochi.zip)
+[Stiahnuť a spustiť hru pre Windows (EXE)](./Tamagochi.exe)
 
-## Spustenie projektu
+Stiahnite súbor Tamagochi.exe a spustite ho dvojklikom. Godot Engine ani samostatný dátový súbor nie sú potrebné; herné zdroje sú súčasťou EXE.
 
-1. Rozbaľte archív `tamagochi.zip`.
-2. Otvorte Godot Engine 4.7 a vyberte súbor `project.godot`.
-3. Spustite hlavnú scénu projektu.
+## Zdrojový projekt
+
+[Stiahnuť ZIP archív zdrojového projektu](./tamagochi.zip)
+
+ZIP obsahuje projektové súbory na otvorenie alebo úpravu v Godot Engine 4.7. Na hranie použite EXE uvedený vyššie.
 
 ## Ovládanie
 
