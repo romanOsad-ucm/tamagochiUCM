@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cgyxbg4w6q7vv"]
+
+[ext_resource type="Script" uid="uid://cu3gkqnmu0vdb" path="res://main.gd" id="1_main"]
+
+[node name="Tamagochi" type="Node2D" unique_id=1363760637]
+script = ExtResource("1_main")
